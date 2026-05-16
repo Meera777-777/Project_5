@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>View Trips</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>All Trips</h1>
+    </header>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="add.html">Add</a>
+      <a href="delete.html">Delete</a>
+      <a href="edit.html">Update</a>
+      <a href="view.html">View</a>
+      <a href="documentation.html">Documentation</a>
+    </nav>
+
+    <div class="container">
+      <div class="left">
+        <p>View all stored trips</p>
+      </div>
+
+      <div class="right">
+        <h2>Trips Table</h2>
+
+        <button onclick="loadData()">Load Trips</button>
+
+        <br /><br />
+
+        <table border="1">
+          <thead>
+            <tr>
+              <th>Ride ID</th>
+              <th>Start</th>
+              <th>End</th>
+              <th>Type</th>
+            </tr>
+          </thead>
+
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2026 Meera Washington</p>
+    </footer>
+
+    <script src="js/view.js"></script>
+  </body>
+</html>

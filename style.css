@@ -1,0 +1,117 @@
+body {
+  font-family: "Arial", sans-serif;
+  background: linear-gradient(135deg, #d9f7f7, #f5f7ff);
+  margin: 0;
+  padding: 0;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(90deg, #0f2d52, #2a5d9f);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  letter-spacing: 1px;
+}
+
+/* NAVBAR */
+nav {
+  background-color: #1e3f66;
+  padding: 12px;
+  text-align: center;
+}
+
+nav a {
+  color: #ffffff;
+  margin: 12px;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 6px 10px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background-color: #7fd6d6;
+  color: #0f2d52;
+}
+
+/* MAIN LAYOUT */
+.container {
+  display: flex;
+  margin: 25px;
+  gap: 15px;
+}
+
+/* LEFT PANEL */
+.left {
+  width: 30%;
+  background: #bff3f3;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* RIGHT PANEL */
+.right {
+  width: 70%;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* INPUT FIELDS */
+input {
+  width: 90%;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  border: 1px solid #bcd;
+  border-radius: 8px;
+}
+
+/* BUTTONS */
+input[type="submit"],
+button {
+  background-color: #2a5d9f;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+input[type="submit"]:hover,
+button:hover {
+  background-color: #7fd6d6;
+  color: #0f2d52;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th {
+  background-color: #2a5d9f;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* FOOTER */
+footer {
+  background: #0f2d52;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  margin-top: 30px;
+}

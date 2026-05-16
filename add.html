@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Add Trip</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Add Trip</h1>
+    </header>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="add.html">Add</a>
+      <a href="delete.html">Delete</a>
+      <a href="edit.html">Update</a>
+      <a href="view.html">View</a>
+      <a href="documentation.html">Documentation</a>
+    </nav>
+
+    <div class="container">
+      <div class="left">
+        <p>Enter trip details below</p>
+      </div>
+
+      <div class="right">
+        <h2>Add New Trip</h2>
+
+        <form id="addForm">
+          <label>Ride ID:</label><br />
+          <input type="text" id="ride_id" /><br /><br />
+
+          <label>Start Station:</label><br />
+          <input type="text" id="start_station" /><br /><br />
+
+          <label>End Station:</label><br />
+          <input type="text" id="end_station" /><br /><br />
+
+          <label>Rider Type:</label><br />
+          <input type="text" id="rider_type" /><br /><br />
+
+          <input type="submit" value="Add Trip" />
+        </form>
+
+        <p id="response"></p>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2026 Meera Washington</p>
+    </footer>
+
+    <script src="js/add.js"></script>
+  </body>
+</html>

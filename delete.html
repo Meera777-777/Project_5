@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Delete Trip</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Delete Trip</h1>
+    </header>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="add.html">Add</a>
+      <a href="delete.html">Delete</a>
+      <a href="edit.html">Update</a>
+      <a href="view.html">View</a>
+      <a href="documentation.html">Documentation</a>
+    </nav>
+
+    <div class="container">
+      <div class="left">
+        <p>Delete a trip using Ride ID</p>
+      </div>
+
+      <div class="right">
+        <h2>Delete Trip</h2>
+
+        <form id="deleteForm">
+          <label>Ride ID:</label><br />
+          <input type="text" id="delete_id" /><br /><br />
+
+          <input type="submit" value="Delete" />
+        </form>
+
+        <p id="deleteResponse"></p>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2026 Meera Washington</p>
+    </footer>
+
+    <script src="js/delete.js"></script>
+  </body>
+</html>

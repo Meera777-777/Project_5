@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Documentation</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Project Documentation</h1>
+    </header>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="add.html">Add</a>
+      <a href="delete.html">Delete</a>
+      <a href="edit.html">Update</a>
+      <a href="view.html">View</a>
+      <a href="documentation.html">Documentation</a>
+    </nav>
+
+    <div class="container">
+      <div class="right">
+        <h2>Project Overview</h2>
+        <p>
+          This project is a full-stack web-based application designed to manage
+          trip records. It allows users to perform CRUD operations (Create,
+          Read, Update, Delete) through a user-friendly interface connected to a
+          PostgreSQL database.
+        </p>
+
+        <h2>App Information</h2>
+        <p><b>App Name:</b> Trip Management System</p>
+        <p><b>Developer:</b> Meera Washington</p>
+        <p><b>Year:</b> 2026</p>
+
+        <h2>Technologies Used</h2>
+        <p><b>Frontend:</b> HTML, CSS, JavaScript</p>
+        <p><b>Backend:</b> PHP (PDO)</p>
+        <p><b>Database:</b> PostgreSQL (pgAdmin)</p>
+        <p><b>Server Environment:</b> XAMPP (Apache)</p>
+        <p><b>Data Communication:</b> AJAX (Fetch API)</p>
+
+        <h2>System Requirements</h2>
+        <p><b>Software:</b> XAMPP, PostgreSQL (pgAdmin), Web Browser</p>
+        <p><b>Hardware:</b> Standard computer with internet browser</p>
+
+        <h2>Setup Instructions</h2>
+        <p>1. Install XAMPP and PostgreSQL</p>
+        <p>2. Start Apache using XAMPP Control Panel</p>
+        <p>3. Create a PostgreSQL database named <b>trips_db</b></p>
+        <p>4. Create the trips table using SQL</p>
+        <p>5. Place project folder inside <b>htdocs</b></p>
+        <p>6. Update database credentials in <b>db.php</b></p>
+        <p>7. Open the app using <b>http://localhost/trip_project</b></p>
+
+        <h2>Database Schema</h2>
+        <p>
+          The application uses a table named <b>trips</b> with the following
+          fields:
+        </p>
+        <ul>
+          <li>ride_id (Primary Key)</li>
+          <li>start_station</li>
+          <li>end_station</li>
+          <li>rider_type</li>
+        </ul>
+
+        <h2>How to Use</h2>
+        <p>
+          <b>Add Page:</b> Enter trip details and submit to store in database
+        </p>
+        <p><b>View Page:</b> Retrieve and display all trip records</p>
+        <p><b>Update Page:</b> Modify an existing trip using Ride ID</p>
+        <p><b>Delete Page:</b> Remove a trip record using Ride ID</p>
+
+        <h2>Features</h2>
+        <ul>
+          <li>Full CRUD functionality</li>
+          <li>Real-time data updates using AJAX</li>
+          <li>Backend database integration using PHP and PDO</li>
+          <li>Responsive and styled user interface</li>
+        </ul>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2026 Meera Washington | hl8005@wayne.edu</p>
+    </footer>
+  </body>
+</html>
